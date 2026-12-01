@@ -5,7 +5,13 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <script>if(window.location.hash){history.replaceState(null,document.title,window.location.pathname+window.location.search);}</script>
 <title>Kunal — Digital Marketing Manager</title>
-<link href="https://fonts.googleapis.com/css2?family=Clash+Display:wght@400;500;600;700&family=Cabinet+Grotesk:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+<meta name="description" content="Kunal — Digital Marketing Manager in Delhi. Meta Ads, Google Ads, SEO and Shopify growth for D2C brands.">
+<meta property="og:title" content="Kunal — Digital Marketing Manager">
+<meta property="og:description" content="Real campaign results, services and projects. Meta Ads · Google Ads · SEO · Shopify.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#04080f">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>📈</text></svg>">
+<link href="https://api.fontshare.com/v2/css?f[]=clash-display@400,500,600,700&f[]=cabinet-grotesk@300,400,500,700,800&display=swap" rel="stylesheet">
 <style>
 * { margin: 0; padding: 0; box-sizing: border-box; }
 html { scroll-behavior: smooth; }
@@ -104,6 +110,16 @@ section { padding:100px 6%; }
 .rc-metrics { display:grid; grid-template-columns:repeat(3,1fr); gap:12px; }
 .rc-metric-val { font-family:'Clash Display',sans-serif; font-weight:700; font-size:1.15rem; color:var(--blue3); }
 .rc-metric-key { font-size:0.68rem; color:var(--muted); text-transform:uppercase; letter-spacing:0.07em; margin-top:2px; }
+.svc-grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(250px,1fr)); gap:18px; }
+.svc-card { background:var(--card); border:1px solid var(--border2); border-radius:14px; padding:26px; transition:all .3s; }
+.svc-card:hover { border-color:rgba(37,99,235,.4); transform:translateY(-4px); }
+.svc-card h3 { font-family:'Clash Display',sans-serif; font-size:1.05rem; margin-bottom:8px; }
+.svc-card p { font-size:.85rem; color:var(--muted2); line-height:1.6; }
+.svc-cta { margin-top:40px; }
+.proj-thumb { height:170px; background:linear-gradient(135deg,var(--card2),#0a1a3a); display:flex; align-items:center; justify-content:center; font-size:2.6rem; }
+.proj-thumb img { width:100%; height:100%; object-fit:cover; }
+.proj-link { display:inline-block; margin-top:16px; color:var(--blue3); font-weight:600; font-size:.85rem; text-decoration:none; }
+.proj-link:hover { color:var(--blue2); }
 .edu-grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(280px,1fr)); gap:18px; }
 .edu-card { background:var(--card); border:1px solid var(--border2); border-radius:14px; padding:24px; transition:all 0.3s; }
 .edu-card:hover { border-color:rgba(37,99,235,0.3); transform:translateY(-3px); }
@@ -128,9 +144,12 @@ section { padding:100px 6%; }
 footer { padding:28px 6%; border-top:1px solid var(--border); display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:12px; color:var(--muted); font-size:0.8rem; }
 .footer-logo { font-family:'Clash Display',sans-serif; font-weight:700; font-size:1rem; color:var(--text); }
 .footer-logo em { font-style:normal; color:var(--blue2); }
+.wa-float { position:fixed; right:22px; bottom:22px; z-index:1001; background:#22c55e; color:#fff; width:54px; height:54px; border-radius:50%; display:flex; align-items:center; justify-content:center; font-size:1.6rem; text-decoration:none; box-shadow:0 10px 30px rgba(34,197,94,.4); }
 .reveal { opacity:0; transform:translateY(30px); transition:opacity 0.7s ease,transform 0.7s ease; }
 .reveal.on { opacity:1; transform:translateY(0); }
 @media(max-width:640px){ nav{padding:14px 4%;} .nav-links{display:none;} section{padding:70px 4%;} .hero-stats{flex-direction:column;} .stat-block{border-right:none;border-bottom:1px solid var(--border2);} .stat-block:last-child{border-bottom:none;} }
+@media(hover:none){ body{cursor:auto;} .cursor,.cursor-ring{display:none;} }
+@media(prefers-reduced-motion:reduce){ *{animation:none!important;transition:none!important;} .reveal{opacity:1;transform:none;} }
 ::-webkit-scrollbar{width:4px;} ::-webkit-scrollbar-track{background:var(--bg);} ::-webkit-scrollbar-thumb{background:var(--blue);border-radius:2px;}
 </style>
 </head>
@@ -144,6 +163,8 @@ footer { padding:28px 6%; border-top:1px solid var(--border); display:flex; just
     <li><a href="#skills">Skills</a></li>
     <li><a href="#experience">Experience</a></li>
     <li><a href="#results">Results</a></li>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#projects">Projects</a></li>
     <li><a href="#education">Education</a></li>
     <li><a href="#contact" class="nav-cta">Hire Me</a></li>
   </ul>
@@ -161,9 +182,10 @@ footer { padding:28px 6%; border-top:1px solid var(--border); display:flex; just
     <div class="hero-actions">
       <a href="#results" class="btn-main">View Campaign Results ↓</a>
       <a href="mailto:Kunalbaswal63@gmail.com" class="btn-ghost">Get In Touch</a>
+      <a href="https://wa.me/919210311551?text=Hi%20Kunal%2C%20I%20want%20a%20free%20marketing%20audit" target="_blank" rel="noopener" class="btn-ghost">Free Audit</a>
     </div>
     <div class="hero-stats">
-      <div class="stat-block"><div class="stat-val">1<em>+</em></div><div class="stat-key">Year Experience</div></div>
+      <div class="stat-block"><div class="stat-val">1.5<em>+</em></div><div class="stat-key">Year Experience</div></div>
       <div class="stat-block"><div class="stat-val">288<em>+</em></div><div class="stat-key">Campaigns Run</div></div>
       <div class="stat-block"><div class="stat-val">5.14<em>%</em></div><div class="stat-key">Best CTR Achieved</div></div>
       <div class="stat-block"><div class="stat-val">11x</div><div class="stat-key">Instagram Growth</div></div>
@@ -189,7 +211,7 @@ footer { padding:28px 6%; border-top:1px solid var(--border); display:flex; just
   <div class="exp-grid">
     <div class="exp-card featured reveal">
       <div class="exp-badge"><span class="exp-badge-dot"></span>Currently Working</div>
-      <div class="exp-company"><a href="https://www.unigenlifestyle.com/" target="_blank">Unigen Lifestyle</a></div>
+      <div class="exp-company"><a href="https://www.unigenlifestyle.com/" target="_blank" rel="noopener">Unigen Lifestyle</a></div>
       <div class="exp-role">Social Media & Digital Marketing Manager</div>
       <div class="exp-date">2026 — Present · Electronics Brand</div>
       <ul class="exp-points">
@@ -203,7 +225,7 @@ footer { padding:28px 6%; border-top:1px solid var(--border); display:flex; just
     </div>
     <div class="exp-card reveal">
       <div class="exp-badge past"><span class="exp-badge-dot"></span>6 Months Internship</div>
-      <div class="exp-company"><a href="https://godigitalwebindia.com/" target="_blank">Go Digital Web India</a></div>
+      <div class="exp-company"><a href="https://godigitalwebindia.com/" target="_blank" rel="noopener">Go Digital Web India</a></div>
       <div class="exp-role">Digital Marketing Intern</div>
       <div class="exp-date">Jun 2025 — Jan 2026</div>
       <ul class="exp-points">
@@ -229,15 +251,39 @@ footer { padding:28px 6%; border-top:1px solid var(--border); display:flex; just
   </div>
 </section>
 
+<section id="services">
+  <div class="reveal"><div class="s-label">Kunal DIGI HUB</div><h2 class="s-title">Services</h2><p class="s-sub">Freelance work for brands that want more leads and sales, not just more likes.</p></div>
+  <div class="svc-grid">
+    <div class="svc-card reveal"><h3>Website & Landing Pages</h3><p>Fast, mobile-first sites on Shopify, WordPress or custom code, built to convert visitors into enquiries.</p></div>
+    <div class="svc-card reveal"><h3>Meta Ads</h3><p>Facebook and Instagram campaigns: setup, creatives, audiences, retargeting and weekly optimization.</p></div>
+    <div class="svc-card reveal"><h3>Google Ads</h3><p>Search campaigns with keyword research, conversion tracking and negative keyword cleanup.</p></div>
+    <div class="svc-card reveal"><h3>Social Media Management</h3><p>Content calendar, Reels, creatives and community handling for steady organic growth.</p></div>
+  </div>
+  <div class="svc-cta reveal"><a href="https://wa.me/919210311551?text=Hi%20Kunal%2C%20I%20want%20a%20free%20marketing%20audit" target="_blank" rel="noopener" class="btn-main">Book a Free Audit</a></div>
+</section>
+
+<section id="projects" style="background:var(--surface)">
+  <div class="reveal"><div class="s-label">Built By Me</div><h2 class="s-title">Websites & Landing Pages</h2><p class="s-sub">Live projects you can open and check yourself.</p></div>
+  <div class="results-grid">
+    <div class="result-card reveal">
+      <div class="proj-thumb">🛍️</div> <!-- screenshot ho to: <img src="img/unigen.webp" alt="Unigen Lifestyle store" loading="lazy"> -->
+      <div class="rc-body">
+        <div class="rc-title">Unigen Lifestyle Store</div>
+        <div class="rc-desc" style="margin-top:8px">Shopify store for GaN chargers, USB hubs and audio accessories. Optimized for speed, trust elements and product page conversions.</div>
+        <a class="proj-link" href="https://www.unigenlifestyle.com/" target="_blank" rel="noopener">View Live Site ↗</a>
+      </div>
+    </div>
+    <!-- Naya project: upar wale card ko copy karke naam, description aur link badal de -->
+  </div>
+</section>
+
 <section id="education">
   <div class="reveal"><div class="s-label">Qualifications</div><h2 class="s-title">Education</h2><p class="s-sub">Strong academic foundation combined with professional digital marketing certifications.</p></div>
   <div class="edu-grid">
-    <div class="edu-card reveal"><div class="edu-icon">🎓</div><div class="edu-degree">Advanced Diploma in Digital Marketing</div><div class="edu-institute"><a href="https://www.unnatcampus.com/" target="_blank">Unnat College</a></div><div class="edu-year">Professional Certification</div></div>
-    <div class="edu-card reveal"><div class="edu-icon">💻</div><div class="edu-degree">Advanced Diploma in Computer Application</div><div class="edu-institute"><a href="https://www.unnatcampus.com/" target="_blank">Unnat College</a></div><div class="edu-year">Professional Certification</div></div>
-    <div class="edu-card reveal"><div class="edu-icon">📊</div><div class="edu-degree">Executive Master Diploma in Business Management & Administration</div><div class="edu-institute"><a href="https://www.unnatcampus.com/" target="_blank">Unnat College</a></div><div class="edu-year">Professional Certification</div></div>
-    <div class="edu-card reveal"><div class="edu-icon">🏛️</div><div class="edu-degree">BBA — Bachelor of Business Administration (1st Year)</div><div class="edu-institute"><a href="https://subhartidde.com/" target="_blank">Swami Vivekanand Subharti University</a></div><div class="edu-year">Currently Pursuing</div></div>
-    <div class="edu-card reveal"><div class="edu-icon">📘</div><div class="edu-degree">12th Standard — CBSE Board</div><div class="edu-institute">Saivodaya Vidyalaya</div><div class="edu-year">2024 – 2025</div></div>
-    <div class="edu-card reveal"><div class="edu-icon">📗</div><div class="edu-degree">10th Standard — CBSE Board</div><div class="edu-institute">Saivodaya Vidyalaya</div><div class="edu-year">2022 – 2023</div></div>
+    <div class="edu-card reveal"><div class="edu-icon">🎓</div><div class="edu-degree">Advanced Diploma in Digital Marketing</div><div class="edu-institute"><a href="https://www.unnatcampus.com/" target="_blank" rel="noopener">Unnat College</a></div><div class="edu-year">Professional Certification</div></div>
+    <div class="edu-card reveal"><div class="edu-icon">💻</div><div class="edu-degree">Advanced Diploma in Computer Application</div><div class="edu-institute"><a href="https://www.unnatcampus.com/" target="_blank" rel="noopener">Unnat College</a></div><div class="edu-year">Professional Certification</div></div>
+    <div class="edu-card reveal"><div class="edu-icon">📊</div><div class="edu-degree">Executive Master Diploma in Business Management & Administration</div><div class="edu-institute"><a href="https://www.unnatcampus.com/" target="_blank" rel="noopener">Unnat College</a></div><div class="edu-year">Professional Certification</div></div>
+    <div class="edu-card reveal"><div class="edu-icon">🏛️</div><div class="edu-degree">BBA — Bachelor of Business Administration (1st Year)</div><div class="edu-institute"><a href="https://subhartidde.com/" target="_blank" rel="noopener">Swami Vivekanand Subharti University</a></div><div class="edu-year">Currently Pursuing</div></div>
   </div>
 </section>
 
@@ -271,17 +317,19 @@ footer { padding:28px 6%; border-top:1px solid var(--border); display:flex; just
   <div class="contact-grid reveal">
     <a href="tel:+919210311551" class="contact-item"><div class="contact-item-icon">📞</div>+91 92103 11551</a>
     <a href="mailto:Kunalbaswal63@gmail.com" class="contact-item"><div class="contact-item-icon">📧</div>Kunalbaswal63@gmail.com</a>
-    <a href="https://www.linkedin.com/in/kunal-baswal-06bb00330" target="_blank" class="contact-item"><div class="contact-item-icon">💼</div>LinkedIn Profile</a>
-    <a href="https://www.instagram.com/unigen_lifestyle/" target="_blank" class="contact-item"><div class="contact-item-icon">📸</div>@unigen_lifestyle</a>
-    <a href="https://wa.me/919210311551" target="_blank" class="contact-item"><div class="contact-item-icon">💬</div>WhatsApp Me</a>
+    <a href="https://www.linkedin.com/in/kunal-baswal-06bb00330" target="_blank" rel="noopener" class="contact-item"><div class="contact-item-icon">💼</div>LinkedIn Profile</a>
+    <a href="https://www.instagram.com/unigen_lifestyle/" target="_blank" rel="noopener" class="contact-item"><div class="contact-item-icon">📸</div>@unigen_lifestyle</a>
+    <a href="https://wa.me/919210311551" target="_blank" rel="noopener" class="contact-item"><div class="contact-item-icon">💬</div>WhatsApp Me</a>
   </div>
 </section>
 
 <footer>
   <div class="footer-logo">K<em>.</em></div>
   <div>Kunal — Digital Marketing Manager</div>
-  <div>© 2025 All rights reserved</div>
+  <div>© 2026 All rights reserved</div>
 </footer>
+
+<a href="https://wa.me/919210311551" target="_blank" rel="noopener" class="wa-float" aria-label="Chat on WhatsApp">💬</a>
 
 <script>
 // SCROLL TO TOP FIX
@@ -302,7 +350,7 @@ function animCursor(){
   requestAnimationFrame(animCursor);
 }
 animCursor();
-document.querySelectorAll('a,button,.skill-card,.result-card,.tool-chip').forEach(el=>{
+document.querySelectorAll('a,button,.skill-card,.result-card,.tool-chip,.svc-card').forEach(el=>{
   el.addEventListener('mouseenter',()=>{cur.style.transform='scale(2.5)';ring.style.transform='scale(1.5)';ring.style.borderColor='rgba(59,130,246,0.7)';});
   el.addEventListener('mouseleave',()=>{cur.style.transform='scale(1)';ring.style.transform='scale(1)';ring.style.borderColor='rgba(59,130,246,0.4)';});
 });
